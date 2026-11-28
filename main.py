@@ -15,6 +15,6 @@ def main():
 	
 	print("-" * 25)
 	print("Demo finished successfully.")
-
+	pritn("This is an update test.")
 if __name__ == "__main__":
 	main()
